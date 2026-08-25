@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>V Ganesh | Resume</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+          rel="stylesheet">
+
+    <style>
+
+        :root {
+            --green: #245c46;
+            --ink: #17281f;
+            --muted: #64736b;
+            --line: #d7ded7;
+            --cream: #f5f4ef;
+            --accent: #cbe96e;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #e9eee8;
+            color: var(--ink);
+            font-family: "DM Sans", Arial, sans-serif;
+            line-height: 1.5;
+        }
+
+        .resume-container {
+            width: min(900px, calc(100% - 30px));
+            margin: 30px auto;
+            background: var(--white);
+            padding: 55px 65px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+        }
+
+        /* HEADER */
+
+        .header {
+            border-bottom: 3px solid var(--green);
+            padding-bottom: 22px;
+            margin-bottom: 25px;
+        }
+
+        .name {
+            margin: 0;
+            font-family: "Playfair Display", Georgia, serif;
+            font-size: 48px;
+            line-height: 1;
+            letter-spacing: -1px;
+        }
+
+        .name span {
+            color: var(--green);
+        }
+
+        .title {
+            margin: 10px 0 16px;
+            color: var(--green);
+            font-size: 17px;
+            font-weight: 700;
+        }
+
+        .contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 18px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .contact a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            color: var(--green);
+        }
+
+        /* SECTIONS */
+
+        .section {
+            margin-top: 25px;
+        }
+
+        .section-title {
+            margin: 0 0 10px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid var(--line);
+            color: var(--green);
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .section p {
+            margin: 0;
+            color: #39463f;
+            font-size: 13.5px;
+        }
+
+        /* EDUCATION */
+
+        .education-item {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 20px;
+        }
+
+        .education-item h3 {
+            margin: 0;
+            font-size: 16px;
+        }
+
+        .education-item h4 {
+            margin: 3px 0;
+            color: var(--green);
+            font-size: 14px;
+        }
+
+        .education-item p {
+            margin-top: 5px;
+        }
+
+        .education-year {
+            color: var(--green);
+            font-size: 13px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        /* SKILLS */
+
+        .skills {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 9px 35px;
+        }
+
+        .skill-row {
+            display: flex;
+            gap: 7px;
+            font-size: 13.5px;
+        }
+
+        .skill-row strong {
+            min-width: 125px;
+        }
+
+        /* PROJECTS */
+
+        .project {
+            margin-bottom: 13px;
+        }
+
+        .project:last-child {
+            margin-bottom: 0;
+        }
+
+        .project h3 {
+            margin: 0 0 3px;
+            font-size: 15px;
+        }
+
+        .project p {
+            font-size: 13px;
+        }
+
+        /* LEADERSHIP */
+
+        .experience h3 {
+            margin: 0;
+            font-size: 15px;
+        }
+
+        .experience .organization {
+            margin: 2px 0 5px;
+            color: var(--green);
+            font-weight: 700;
+            font-size: 13.5px;
+        }
+
+        .experience ul {
+            margin: 5px 0 0;
+            padding-left: 20px;
+            color: #39463f;
+            font-size: 13px;
+        }
+
+        .experience li {
+            margin-bottom: 3px;
+        }
+
+        /* CERTIFICATES */
+
+        .certificates {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+        }
+
+        .certificate {
+            padding: 10px 12px;
+            border-left: 3px solid var(--green);
+            background: var(--cream);
+            font-size: 12.5px;
+            font-weight: 600;
+        }
+
+        /* SPORTS */
+
+        .sports {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .sports-icon {
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--green);
+            color: var(--accent);
+            border-radius: 50%;
+            font-weight: 700;
+        }
+
+        /* BUTTONS */
+
+        .actions {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin: 25px auto;
+        }
+
+        button {
+            border: 0;
+            padding: 11px 18px;
+            background: var(--green);
+            color: white;
+            font-family: inherit;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #193f31;
+        }
+
+        /* PRINT */
+
+        @media print {
+
+            body {
+                background: white;
+            }
+
+            .resume-container {
+                width: 100%;
+                margin: 0;
+                padding: 35px 45px;
+                box-shadow: none;
+            }
+
+            .actions {
+                display: none;
+            }
+
+            a {
+                color: inherit !important;
+            }
+
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 650px) {
+
+            .resume-container {
+                padding: 30px 25px;
+            }
+
+            .name {
+                font-size: 38px;
+            }
+
+            .education-item {
+                grid-template-columns: 1fr;
+                gap: 3px;
+            }
+
+            .skills {
+                grid-template-columns: 1fr;
+            }
+
+            .certificates {
+                grid-template-columns: 1fr;
+            }
+
+            .contact {
+                flex-direction: column;
+                gap: 3px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<div class="resume-container">
+
+
+    <!-- =================================================
+         HEADER
+    ================================================= -->
+
+    <header class="header">
+
+        <h1 class="name">
+            V <span>Ganesh</span>
+        </h1>
+
+        <p class="title">
+            CSE – AI/ML Student
+        </p>
+
+        <div class="contact">
+
+            <a href="mailto:ganesh171708@gmail.com">
+                ganesh171708@gmail.com
+            </a>
+
+            <a href="tel:8217352079">
+                8217352079
+            </a>
+
+            <span>
+                Bangalore, India
+            </span>
+
+            <a href="https://github.com/V-ganesh08"
+               target="_blank">
+                GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/ganesh-94b226341"
+               target="_blank">
+                LinkedIn
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =================================================
+         CAREER OBJECTIVE
+    ================================================= -->
+
+    <section class="section">
+
+        <h2 class="section-title">
+            Career Objective
+        </h2>
+
+        <p>
+
+            To continuously develop my programming, database and
+            software development skills while building practical
+            projects, solving problems and exploring Artificial
+            Intelligence and Machine Learning technologies. I aim
+            to grow as a technology professional and contribute
+            to meaningful software solutions.
+
+        </p>
+
+    </section>
+
+
+
+    <!-- =================================================
+         EDUCATION
+    ================================================= -->
+
+    <section class="section">
+
+        <h2 class="section-title">
+            Education
+        </h2>
+
+
+        <div class="education-item">
+
+            <div>
+
+                <h3>
+                    Bachelor of Engineering (B.E.)
+                </h3>
+
+                <h4>
+                    Artificial Intelligence and Machine Learning
+                </h4>
+
+                <p>
+                    East Point College of Engineering and Technology
+                </p>
+
+                <p>
+                    Bangalore, India
+                </p>
+
+            </div>
+
+
+            <div class="education-year">
+
+                2024 – 2028
+
+            </div>
+
+        </div>
+
+        <p style="margin-top: 7px;">
+            Currently pursuing 3rd Year.
+        </p>
+
+    </section>
+
+
+
+    <!-- =================================================
+         TECHNICAL SKILLS
+    ================================================= -->
+
+    <section class="section">
+
+        <h2 class="section-title">
+            Technical Skills
+        </h2>
+
+
+        <div class="skills">
+
+
+            <div class="skill-row">
+
+                <strong>
+                    Programming:
+                </strong>
+
+                <span>
+                    Python, C, C++
+                </span>
+
+            </div>
+
+
+            <div class="skill-row">
+
+                <strong>
+                    Database:
+                </strong>
+
+                <span>
+                    MySQL, SQL
+                </span>
+
+            </div>
+
+
+            <div class="skill-row">
+
+                <strong>
+                    Tools:
+                </strong>
+
+                <span>
+                    VS Code, Git, GitHub
+                </span>
+
+            </div>
+
+
+            <div class="skill-row">
+
+                <strong>
+                    Areas:
+                </strong>
+
+                <span>
+                    Artificial Intelligence, Machine Learning
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         PROJECTS
+    ================================================= -->
+
+    <section class="section">
+
+        <h2 class="section-title">
+            Projects
+        </h2>
+
+
+        <div class="project">
+
+            <h3>
+                Software & Programming Projects — Coming Soon
+            </h3>
+
+            <p>
+
+                Currently developing practical programming and
+                software projects. Completed projects will be
+                added to the portfolio as they are developed.
+
+            </p>
+
+        </div>
+
+
+        <div class="project">
+
+            <h3>
+                Artificial Intelligence & Machine Learning Projects — Coming Soon
+            </h3>
+
+            <p>
+
+                Future AI and ML projects will be added as I
+                continue developing my technical and problem-solving
+                skills.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         LEADERSHIP
+    ================================================= -->
+
+    <section class="section">
+
+        <h2 class="section-title">
+            Leadership & Experience
+        </h2>
+
+
+        <div class="experience">
+
+            <h3>
+                Event Coordinator
+            </h3>
+
+            <div class="organization">
+                Hackoverse Coding Club
+            </div>
+
+
+            <ul>
+
+                <li>
+                    Actively involved in organizing and coordinating
+                    coding-related events and competitions.
+                </li>
+
+                <li>
+                    Worked with team members to plan event activities
+                    and coordinate participants.
+                </li>
+
+                <li>
+                    Assisted in managing event rounds and technical
+                    activities.
+                </li>
+
+                <li>
+                    Helped create engaging technical challenges
+                    for participants.
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         CERTIFICATES
+    ================================================= -->
+
+    <section class="section">
+
+        <h2 class="section-title">
+            Certifications
+        </h2>
+
+
+        <div class="certificates">
+
+
+            <div class="certificate">
+                Python Essentials
+            </div>
+
+
+            <div class="certificate">
+                AI Upskilling
+            </div>
+
+
+            <div class="certificate">
+                Technology Job Simulation
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         ACHIEVEMENTS
+    ================================================= -->
+
+    <section class="section">
+
+        <h2 class="section-title">
+            Coding & Activities
+        </h2>
+
+
+        <ul style="
+            margin:0;
+            padding-left:20px;
+            color:#39463f;
+            font-size:13px;
+        ">
+
+            <li>
+                Participated in coding competitions.
+            </li>
+
+            <li>
+                Participated in programming challenges.
+            </li>
+
+            <li>
+                Participated in technical activities and events.
+            </li>
+
+            <li>
+                Contributed to organizing coding club competitions.
+            </li>
+
+        </ul>
+
+    </section>
+
+
+
+    <!-- =================================================
+         SPORTS
+    ================================================= -->
+
+    <section class="section">
+
+        <h2 class="section-title">
+            Sports
+        </h2>
+
+
+        <div class="sports">
+
+            <div class="sports-icon">
+                K
+            </div>
+
+
+            <p>
+
+                <strong>Kabaddi</strong><br>
+
+                Passionate about Kabaddi and team sports,
+                with an interest in teamwork, discipline,
+                strategy and maintaining an active lifestyle.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+</div>
+
+
+
+<!-- =================================================
+     PRINT / SAVE PDF
+===================================================== -->
+
+<div class="actions">
+
+    <button onclick="window.print()">
+
+        Print / Save as PDF
+
+    </button>
+
+</div>
+
+
+
+<script>
+
+    /*
+       The browser's print dialog allows you to
+       choose "Save as PDF".
+    */
+
+</script>
+
+
+</body>
+
+</html>
